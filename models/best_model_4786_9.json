@@ -1,0 +1,10 @@
+{
+  "model": "SARIMA",
+  "ref_product": 4786,
+  "country_id": 9,
+  "mape": 34.1835,
+  "mae": 1.4702,
+  "rmse": 1.878,
+  "r2": -0.0033,
+  "trained_at": "2026-05-15T00:55:15.117927"
+}

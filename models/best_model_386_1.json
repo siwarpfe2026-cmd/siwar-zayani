@@ -1,0 +1,10 @@
+{
+  "model": "XGBoost",
+  "ref_product": 386,
+  "country_id": 1,
+  "mape": 37.3795,
+  "mae": 3.1035,
+  "rmse": 6.3353,
+  "r2": 0.4602,
+  "trained_at": "2026-05-15T00:22:58.058240"
+}
